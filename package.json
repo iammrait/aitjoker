@@ -9,7 +9,7 @@
   "homepage": "https://mrait.ca",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrait/aitjoker.git"
+    "url": "https://github.com/iammrait/aitjoker.git"
   },
   "engines": {
     "vscode": "^1.80.0"
