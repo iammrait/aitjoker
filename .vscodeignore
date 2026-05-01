@@ -1,0 +1,13 @@
+.git/**
+.github/**
+.vscode/**
+node_modules/**
+src/**
+scripts/**
+tests/**
+coverage/**
+**/*.tsbuildinfo
+*.vsix
+*.log
+Thumbs.db
+.DS_Store
