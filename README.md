@@ -1,6 +1,6 @@
 # AitJoker Theme
 
-[![Open VSX](https://img.shields.io/badge/Open%20VSX-mrait%2Faitjoker-0c0a10?logo=eclipseide&logoColor=50fa7b)](https://open-vsx.org/extension/mrait/aitjoker)
+[![Open VSX](https://img.shields.io/badge/Open%20VSX-iammrait%2Faitjoker-0c0a10?logo=eclipseide&logoColor=50fa7b)](https://open-vsx.org/extension/iammrait/aitjoker)
 [![Website](https://img.shields.io/badge/mrait.ca-live-9d50d0)](https://mrait.ca)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://mrait.ca/go/discord)
 
@@ -22,10 +22,10 @@ AitJoker is a Joker-inspired `vs-dark` color theme built for Cursor, VS Code, an
 ## Install
 
 1. Open your editor extension marketplace (Open VSX-backed).
-2. Search for **AitJoker** by **mrait**.
+2. Search for **AitJoker** by **iammrait**.
 3. Install and select **AitJoker** as your active theme.
 
-Direct page: [https://open-vsx.org/extension/mrait/aitjoker](https://open-vsx.org/extension/mrait/aitjoker)
+Direct page: [https://open-vsx.org/extension/iammrait/aitjoker](https://open-vsx.org/extension/iammrait/aitjoker)
 
 ## Community
 

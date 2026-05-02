@@ -2,8 +2,8 @@
   "name": "aitjoker",
   "displayName": "AitJoker",
   "description": "Joker-inspired void-dark theme by mrait.ca for VS Code and Open VSX editors.",
-  "version": "1.0.0",
-  "publisher": "mrait",
+  "version": "1.0.1",
+  "publisher": "iammrait",
   "license": "MIT",
   "icon": "icon.png",
   "homepage": "https://mrait.ca",
@@ -23,7 +23,8 @@
     "dark theme",
     "purple",
     "green",
-    "mrait"
+    "mrait",
+    "iammrait"
   ],
   "contributes": {
     "themes": [
